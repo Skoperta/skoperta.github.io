@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <!--
   App page template. Copy this file to apps/<slug>/index.html, then:
-  - Replace every APP_NAME, APP_SLUG, APP_ID and the placeholder text.
+  - Replace every APP_NAME, APP_SLUG, APP_ID and the placeholder text, including the JSON-LD
+    (operatingSystem, applicationCategory, price; drop "offers" if the price is not settled).
   - Put a square icon at apps/<slug>/images/icon.svg (or .png) and screenshots at apps/<slug>/images/*.webp
     (about 600 px wide: `cwebp -q 78 -resize 600 0 in.png -o out.webp`).
   - Remove the noindex line below, and keep one .feature block per screenshot.
@@ -22,12 +23,27 @@
   <link rel="icon" href="/assets/favicon.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="stylesheet" href="/assets/css/style.css">
+  <!-- APP STORE: once the app is live, uncomment and put the numeric App Store ID in place of APP_ID to show Safari's Smart App Banner. -->
   <!-- <meta name="apple-itunes-app" content="app-id=APP_ID"> -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Skoperta">
   <meta property="og:title" content="APP_NAME">
   <meta property="og:description" content="One sentence on what APP_NAME does.">
   <meta property="og:url" content="https://skoperta.com/apps/APP_SLUG/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "APP_NAME",
+    "description": "One sentence on what APP_NAME does.",
+    "operatingSystem": "iOS 17 or later",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://skoperta.com/apps/APP_SLUG/",
+    "screenshot": "https://skoperta.com/apps/APP_SLUG/images/main.webp",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" },
+    "author": { "@type": "Organization", "name": "Skoperta Ltd", "url": "https://skoperta.com/" }
+  }
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -60,7 +76,7 @@
         <h1>The app's promise, in one line.</h1>
         <p class="lead">Two or three sentences on what the app does and why someone would want it.</p>
         <p class="cta-row">
-          <!-- APP STORE: replace href="#" with the App Store link -->
+          <!-- APP STORE: replace href="#" with the App Store link, e.g. https://apps.apple.com/gb/app/APP_SLUG/idAPP_ID -->
           <a class="button store-button" href="#">
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
             Download on the App Store
@@ -105,7 +121,9 @@
 
     <section class="wrap section">
       <h2 class="eyebrow">Get APP_NAME</h2>
+      <h3 class="contact-heading">A closing line that restates the promise.</h3>
       <p class="cta-row">
+        <!-- APP STORE: replace href="#" with the App Store link (same as above) -->
         <a class="button store-button" href="#">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           Download on the App Store
