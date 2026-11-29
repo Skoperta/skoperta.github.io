@@ -17,6 +17,8 @@ Company website for Skoperta Ltd, served by GitHub Pages from the root of the `m
 | `assets/hero/skoperta-blob.svg` | Homepage hero mark: the S logo as a small animated character (pure SVG + CSS, no JavaScript, 8 s loop, still under reduced motion, adapts to light and dark) |
 | `assets/hero/skoperta-blob.json` | The same animation as Lottie (dark-page colours; markers `intro` 0-2 s, `loop` 2-10 s) for use outside the site |
 | `assets/hero/skoperta-blob-poster-dark.webp`, `-light.webp` | Static poster frames at 2x |
+| `assets/why/why-gauge.json` | "Why it matters" detail as Lottie: the S fills a ring gauge to 60 % (`fill` 0-3 s one-shot, then `idle` 3-11 s loop). The page uses an inline SVG twin in `index.html`, animated by scroll in `style.css` (`.why-mark`) |
+| `assets/why/why-gauge-poster-dark.webp`, `-light.webp` | Static poster frames of the 60 % state at 2x |
 | `assets/favicon.svg`, `assets/favicon.png`, `assets/apple-touch-icon.png` | Site icons |
 | `robots.txt`, `sitemap.xml` | Crawler permissions and page list |
 | `CNAME` | Custom domain, managed by GitHub Pages settings; do not edit by hand |

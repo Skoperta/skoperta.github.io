@@ -224,6 +224,48 @@ address { font-style: normal; }
 .stat-caption { margin: 0; color: var(--muted); max-width: 44ch; }
 .why-text { font-size: 1.1rem; }
 
+/* "Why it matters" mark: the S holding a ring gauge that fills to 60 %. Inline SVG in index.html.
+   The fill is scroll-driven (no JavaScript): it runs as the mark scrolls from the bottom of the screen to the middle,
+   then holds. Browsers without scroll-driven animations, and reduced motion, show the finished 60 % state. */
+.why-mark { display: block; width: 110px; height: auto; margin: 0 0 1.25rem -0.25rem; view-timeline: --why block; overflow: visible; }
+.why-mark { --wm-line: #e8e5de; --wm-line-o: .35; --wm-track: #e8e5de; --wm-track-o: .85; --wm-shadow: #e8e5de; --wm-shadow-o: .2; }
+@media (prefers-color-scheme: light) {
+  .why-mark { --wm-line: var(--ink); --wm-line-o: .3; --wm-track: var(--ink); --wm-track-o: .14; --wm-shadow: var(--ink); --wm-shadow-o: .1; }
+}
+.wm-shadow { fill: var(--wm-shadow); opacity: var(--wm-shadow-o); }
+.wm-graph { fill: none; stroke: var(--wm-line); stroke-opacity: var(--wm-line-o); stroke-width: 1; stroke-linecap: round; stroke-dasharray: 100 100; }
+.wm-track { fill: none; stroke: var(--wm-track); stroke-opacity: var(--wm-track-o); stroke-width: 3; }
+.wm-ring { fill: none; stroke: #7fcba4; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 60 100; }
+.wm-happy { opacity: 0; }
+.wm-look { transform: translate(1px, .4px); }
+.wm-b, .wm-eye, .wm-open { transform-box: fill-box; transform-origin: center; }
+.wm-b { transform-origin: 50% 100%; }
+@media (prefers-reduced-motion: no-preference) {
+  .wm-b { animation: wm-breathe 4s cubic-bezier(.45, 0, .55, 1) infinite alternate; }
+  .wm-eye { animation: wm-blink 4s linear infinite 1.8s; }
+  @supports (animation-timeline: view()) {
+    .wm-ring, .wm-graph, .wm-look, .wm-open, .wm-happy { animation-timing-function: cubic-bezier(.45, 0, .55, 1); animation-fill-mode: both; animation-duration: auto; }
+    .wm-ring { animation-name: wm-fill; animation-timeline: --why; animation-range: entry 100% cover 50%; }
+    .wm-graph { animation-name: wm-draw; animation-timeline: --why; animation-range: entry 100% cover 50%; }
+    .wm-look { animation-name: wm-follow; animation-timeline: --why; animation-range: entry 100% cover 62%; }
+    .wm-open { animation-name: wm-squint-open; animation-timeline: --why; animation-range: cover 48% cover 62%; }
+    .wm-happy { animation-name: wm-squint; animation-timeline: --why; animation-range: cover 48% cover 62%; }
+  }
+}
+@keyframes wm-breathe { to { transform: scale(1.02); } }
+@keyframes wm-blink { 0%, 4%, 9%, 100% { transform: scaleY(1); } 6.5% { transform: scaleY(.08); } }
+@keyframes wm-fill { from { stroke-dasharray: 0 100; } to { stroke-dasharray: 60 100; } }
+@keyframes wm-draw { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+@keyframes wm-follow {
+  0% { transform: translate(1.4px, -0.5px); }
+  27% { transform: translate(2.26px, 0.12px); }
+  54% { transform: translate(1.93px, 1.13px); }
+  80% { transform: translate(0.87px, 1.13px); }
+  100% { transform: translate(1px, .4px); }
+}
+@keyframes wm-squint-open { 0%, 100% { transform: scaleY(1); } 25%, 70% { transform: scaleY(0); } }
+@keyframes wm-squint { 0%, 100% { opacity: 0; } 25%, 70% { opacity: 1; } }
+
 .contact-heading { font-size: clamp(1.4rem, 1.1rem + 1vw, 1.75rem); }
 .contact-line {
   margin-top: 1.5rem;
