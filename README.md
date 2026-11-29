@@ -19,6 +19,8 @@ Company website for Skoperta Ltd, served by GitHub Pages from the root of the `m
 | `assets/hero/skoperta-blob-poster-dark.webp`, `-light.webp` | Static poster frames at 2x |
 | `assets/why/why-gauge.json` | "Why it matters" detail as Lottie: the S fills a ring gauge to 60 % (`fill` 0-3 s one-shot, then `idle` 3-11 s loop). The page uses an inline SVG twin in `index.html`, animated by scroll in `style.css` (`.why-mark`) |
 | `assets/why/why-gauge-poster-dark.webp`, `-light.webp` | Static poster frames of the 60 % state at 2x |
+| `assets/work/card-perch.json` | "What we do" detail as Lottie: the S perched on a card edge, reading (10 s loop). The page uses an inline SVG twin on the first card in `index.html`, styled in `style.css` (`.card-mark`) |
+| `assets/work/card-perch-poster-dark.webp`, `-light.webp` | Static poster frames at 2x |
 | `assets/favicon.svg`, `assets/favicon.png`, `assets/apple-touch-icon.png` | Site icons |
 | `robots.txt`, `sitemap.xml` | Crawler permissions and page list |
 | `CNAME` | Custom domain, managed by GitHub Pages settings; do not edit by hand |
