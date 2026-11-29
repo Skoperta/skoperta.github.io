@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 120" width="136" height="120" role="img" aria-label="The Skoperta S, as a small round character, holding a bubble with a line chart in it">
+<!-- Skoperta S-blob. Pure SVG + CSS, no JavaScript. 8 s loop; the sparkline draws once over 2 s.
+     Twin of skoperta-blob.json (Lottie). Holds a still pose under prefers-reduced-motion. -->
+<style>
+:root{--cream:#e8e5de;--glass:#e8e5de;--line:#e8e5de;--dot:#e8e5de;--shadow:#e8e5de;--shadow-o:.2;--glass-o:.1;--rim-o:.45}
+@media (prefers-color-scheme:light){:root{--glass:#171f26;--line:#171f26;--dot:#2e6b4e;--shadow:#171f26;--shadow-o:.1;--glass-o:.05;--rim-o:.3}}
+.b,.eye,.halo,.dot{transform-box:fill-box;transform-origin:center}
+.b{transform-origin:50% 100%;animation:breathe 4s cubic-bezier(.45,0,.55,1) infinite alternate}
+@keyframes breathe{to{transform:scale(1.02)}}
+.eye{animation:blink 8s linear infinite 2s}
+@keyframes blink{8.33%,12.08%{transform:scaleY(1)}10.0%{transform:scaleY(.08)}58.33%,62.08%{transform:scaleY(1)}60.0%{transform:scaleY(.08)}}
+.eyes{animation:glance 8s cubic-bezier(.45,0,.55,1) infinite 2s}
+@keyframes glance{0%,30.0%,53.33%,100%{transform:translate(0,0)}35.0%,48.33%{transform:translate(1.6px,1.1px)}}
+.spark{stroke-dasharray:50;stroke-dashoffset:50;animation:draw 2s cubic-bezier(.45,0,.55,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.dot{opacity:0;animation:on .27s 1.73s forwards,pulse 8s cubic-bezier(.45,0,.55,1) infinite 2s}
+@keyframes on{to{opacity:1}}
+@keyframes pulse{0%,37.5%,50.0%,100%{transform:scale(1)}41.67%{transform:scale(1.35)}}
+.halo{opacity:0;animation:halo 8s cubic-bezier(.45,0,.55,1) infinite 2s}
+@keyframes halo{0%,37.5%{transform:scale(1);opacity:0}40.83%{opacity:.55}52.5%,100%{transform:scale(2.8);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.spark{stroke-dashoffset:0}.dot{opacity:1}}
+</style>
+<ellipse cx="54" cy="111" rx="38" ry="4" style="fill:var(--shadow);opacity:var(--shadow-o)"/>
+<g class="b">
+<g fill="#6bb893"><ellipse cx="33" cy="102" rx="7.5" ry="4.5"/><ellipse cx="57" cy="102" rx="7.5" ry="4.5"/></g>
+<g fill="#7fcba4"><circle cx="46.0" cy="42.62" r="15.75"/></g>
+<path d="M58.06 32.49 C53.36 26.91 45.44 25.28 38.92 28.55 C32.4 31.83 28.99 39.16 30.68 46.26 C32.36 53.36 38.7 58.38 46.0 58.38 C53.3 58.38 59.64 63.39 61.32 70.49 C63.01 77.59 59.6 84.92 53.08 88.2 C46.56 91.47 38.64 89.84 33.94 84.26" fill="none" stroke="#7fcba4" stroke-width="21.875" stroke-linecap="round"/>
+<path d="M25.47706279171689 36.73514245330707 C27.216584803071353 30.668708265530316 31.550871275562635 25.68268203973095 37.31617267033167 23.115804479330464" fill="none" stroke="#e8e5de" stroke-width="3.2" stroke-linecap="round" opacity=".6"/>
+<g fill="#ffb59a" opacity=".7"><ellipse cx="34.1" cy="50.68" rx="3.15" ry="1.75"/><ellipse cx="57.55" cy="49.62" rx="3.15" ry="1.75"/></g>
+<g class="eyes"><g class="eye"><ellipse cx="39.52" cy="41.23" rx="5.08" ry="6.48" fill="#10161b"/><circle cx="37.77" cy="38.78" r="1.49" fill="#e8e5de"/></g><g class="eye"><ellipse cx="52.3" cy="40.18" rx="5.08" ry="6.48" fill="#10161b"/><circle cx="50.55" cy="37.73" r="1.49" fill="#e8e5de"/></g></g>
+<circle cx="92" cy="63" r="21" style="fill:var(--glass);fill-opacity:var(--glass-o);stroke:var(--glass);stroke-opacity:var(--rim-o)" stroke-width="1.4"/>
+<path d="M76.96491806742546 57.527677706789305 C78.58249759364784 53.08341448432121 82.08341448432121 49.582497593647844 86.5276777067893 47.964918067425465" fill="none" stroke="#e8e5de" stroke-width="2.2" stroke-linecap="round" opacity=".55"/>
+<path class="spark" d="M79 69 C80.0 68.5 83.16666666666667 66.16666666666667 85 66 C86.83333333333333 65.83333333333333 88.16666666666667 68.66666666666667 90 68 C91.83333333333333 67.33333333333333 94.33333333333333 62.833333333333336 96 62 C97.66666666666667 61.166666666666664 98.66666666666667 64.0 100 63 C101.33333333333333 62.0 103.33333333333333 57.166666666666664 104 56" fill="none" style="stroke:var(--line)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+<circle class="halo" cx="104" cy="56" r="2.5" style="fill:var(--dot)"/>
+<circle class="dot" cx="104" cy="56" r="2.1" style="fill:var(--dot)"/>
+<g fill="#6bb893"><rect x="-7.5" y="-4.0" width="15" height="8" rx="4.0" transform="translate(77 78) rotate(-38)"/><rect x="-7.0" y="-3.75" width="14" height="7.5" rx="3.75" transform="translate(72 64) rotate(-8)"/></g>
+</g>
+</svg>
