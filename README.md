@@ -14,8 +14,9 @@ Company website for Skoperta Ltd, served by GitHub Pages from the root of the `m
 | `templates/app-page.html` | Starting point for a new app page (noindex, disallowed in `robots.txt`) |
 | `404.html` | Not-found page (GitHub Pages serves it automatically) |
 | `assets/css/style.css` | Design tokens (colours, type, spacing) and layout, shared by every page |
-| `assets/hero/hero-scene.svg` | Animated hero scene (pure SVG + CSS, transparent, follows dark mode, still under reduced motion). Hero number is marked `HERO NUMBER` in the file |
-| `assets/hero/hero-poster-light.webp`, `hero-poster-dark.webp` (+ `.png`) | Static poster frames of the hero scene at 2x |
+| `assets/hero/skoperta-blob.svg` | Homepage hero mark: the S logo as a small animated character (pure SVG + CSS, no JavaScript, 8 s loop, still under reduced motion, adapts to light and dark) |
+| `assets/hero/skoperta-blob.json` | The same animation as Lottie (dark-page colours; markers `intro` 0-2 s, `loop` 2-10 s) for use outside the site |
+| `assets/hero/skoperta-blob-poster-dark.webp`, `-light.webp` | Static poster frames at 2x |
 | `assets/favicon.svg`, `assets/favicon.png`, `assets/apple-touch-icon.png` | Site icons |
 | `robots.txt`, `sitemap.xml` | Crawler permissions and page list |
 | `CNAME` | Custom domain, managed by GitHub Pages settings; do not edit by hand |

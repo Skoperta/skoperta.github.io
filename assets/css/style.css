@@ -135,12 +135,8 @@ address { font-style: normal; }
 
 .hero { padding-block: var(--section-gap); }
 
-/* Homepage hero with the animated scene (/assets/hero/hero-scene.svg) beside the text */
-.hero.has-scene { display: grid; gap: 1.5rem 2.5rem; align-items: center; }
-.hero-scene { width: 100%; height: auto; max-width: 34rem; margin-inline: auto; }
-@media (min-width: 56rem) {
-  .hero.has-scene { grid-template-columns: 1.05fr 1fr; }
-}
+/* Homepage hero mark: the animated S (/assets/hero/skoperta-blob.svg), the page's only moving element */
+.hero-mark { width: 136px; height: auto; max-height: 120px; margin: 0 0 1.5rem -0.5rem; }
 
 .lead {
   font-size: clamp(1.125rem, 1rem + 0.5vw, 1.35rem);
