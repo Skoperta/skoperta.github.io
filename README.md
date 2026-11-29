@@ -14,6 +14,8 @@ Company website for Skoperta Ltd, served by GitHub Pages from the root of the `m
 | `templates/app-page.html` | Starting point for a new app page (noindex, disallowed in `robots.txt`) |
 | `404.html` | Not-found page (GitHub Pages serves it automatically) |
 | `assets/css/style.css` | Design tokens (colours, type, spacing) and layout, shared by every page |
+| `assets/hero/hero-scene.svg` | Animated hero scene (pure SVG + CSS, transparent, follows dark mode, still under reduced motion). Hero number is marked `HERO NUMBER` in the file |
+| `assets/hero/hero-poster-light.webp`, `hero-poster-dark.webp` (+ `.png`) | Static poster frames of the hero scene at 2x |
 | `assets/favicon.svg`, `assets/favicon.png`, `assets/apple-touch-icon.png` | Site icons |
 | `robots.txt`, `sitemap.xml` | Crawler permissions and page list |
 | `CNAME` | Custom domain, managed by GitHub Pages settings; do not edit by hand |

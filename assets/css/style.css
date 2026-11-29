@@ -135,6 +135,13 @@ address { font-style: normal; }
 
 .hero { padding-block: var(--section-gap); }
 
+/* Homepage hero with the animated scene (/assets/hero/hero-scene.svg) beside the text */
+.hero.has-scene { display: grid; gap: 1.5rem 2.5rem; align-items: center; }
+.hero-scene { width: 100%; height: auto; max-width: 34rem; margin-inline: auto; }
+@media (min-width: 56rem) {
+  .hero.has-scene { grid-template-columns: 1.05fr 1fr; }
+}
+
 .lead {
   font-size: clamp(1.125rem, 1rem + 0.5vw, 1.35rem);
   color: var(--muted);
