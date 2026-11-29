@@ -15,6 +15,7 @@ Company website for Skoperta Ltd, served by GitHub Pages from the root of the `m
 | `404.html` | Not-found page (GitHub Pages serves it automatically) |
 | `assets/css/style.css` | Design tokens (colours, type, spacing) and layout, shared by every page |
 | `assets/hero/hero-scene.svg` | Animated hero scene (pure SVG + CSS, transparent, follows dark mode, still under reduced motion). Hero number is marked `HERO NUMBER` in the file |
+| `assets/hero/hero-scene-apps.svg`, `-privacy.svg`, `-404.svg` | Page variants of the hero scene for Apps (3 apps), Privacy (0 cookies) and 404, shown beside each page's opening (`.page-intro.has-scene` in `style.css`). Copies of `hero-scene.svg` with their own number, unit and pill icons: apply any change to the main scene to these too |
 | `assets/hero/hero-poster-light.webp`, `hero-poster-dark.webp` (+ `.png`) | Static poster frames of the hero scene at 2x |
 | `assets/why/why-gauge.json` | "Why it matters" detail as Lottie: the S fills a ring gauge to 60 % (`fill` 0-3 s one-shot, then `idle` 3-11 s loop). The page uses an inline SVG twin in `index.html`, animated by scroll in `style.css` (`.why-mark`) |
 | `assets/why/why-gauge-poster-dark.webp`, `-light.webp` | Static poster frames of the 60 % state at 2x |
